@@ -1,0 +1,19 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-slatebg text-ink min-h-screen;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-image:
+    radial-gradient(circle at 10% 0%, rgba(11, 107, 203, 0.12), transparent 35%),
+    radial-gradient(circle at 90% 20%, rgba(6, 182, 212, 0.12), transparent 40%);
+}
+
+.card {
+  @apply bg-white/90 backdrop-blur rounded-xl shadow-sm border border-slate-200;
+}

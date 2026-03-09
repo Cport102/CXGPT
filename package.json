@@ -1,0 +1,39 @@
+﻿{
+  "name": "sec-edgar-rag-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev",
+    "prisma:push": "prisma db push",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.22.0",
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "autoprefixer": "^10.4.20",
+    "cheerio": "^1.0.0",
+    "next": "^14.2.21",
+    "openai": "^4.76.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "tailwindcss": "^3.4.15",
+    "typescript": "^5.7.2",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/cheerio": "^0.22.35",
+    "eslint": "^8.57.1",
+    "eslint-config-next": "^14.2.21",
+    "prisma": "^5.22.0",
+    "ts-node": "^10.9.2",
+    "vitest": "^2.1.8"
+  }
+}
